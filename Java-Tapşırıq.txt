@@ -1,0 +1,86 @@
+//student
+public class Student {
+String ad;
+String soyad;
+int yas;
+
+public Student (String ad, String soyad, int yas){
+this.ad = ad;
+this.soyad = soyad;
+this.yas = yas;
+}
+
+public void sagirdMelumatlari(){
+System.out.println("Ad: " + ad);
+System.out.println("Soyad: " + soyad);
+System.out.println("Yas: " + yas);
+}
+
+public static void main(String []args){
+Student telebe1 = new Student("Nuriya", "Ashirova", 19);
+telebe1.sagirdMelumatlari();
+}
+}
+
+-------------------------------------------------------------------------------
+//2
+public class Main {
+public static void main(String[] args) {
+String name = "Pizza";
+int quantity = 15;
+double price = 5.67;
+boolean inStock = true;
+
+System.out.println(name);
+System.out.println(quantity);
+System.out.println(price);
+System.out.println(inStock);
+
+double b = 7.9;
+int casted = (int) b;
+long rounded = Math.round(b);
+
+System.out.println(casted);
+System.out.println(rounded);
+
+byte f = (byte) 130;
+System.out.println(f);
+}
+}
+
+-------------------------------------------------------------------------------
+
+//3
+public class Main {
+public static void main(String[]args){
+int Seconds = 4000;
+int Hours = Seconds / 3600;
+int Minutes = (Seconds % 3600) / 60;
+int RemainingSeconds = Seconds % 60;
+System.out.println(Hours + " Hours, " + Minutes + " Minutes, " + RemainingSeconds + " Seconds");
+
+int a = 37;
+double d = a * 9.0 / 5 + 32;
+System.out.println(d);
+int Result = 10 - 2 * 3 + 8 / 4 % 3;
+System.out.println("Result: " + Result);
+}
+}
+
+------------------------------------------------------------------------------
+
+//4
+
+public class Main {
+public static void main(String[] args) {
+String email = "ada.lovelace@example.com";
+int at = email.indexOf('@');
+String username = email.substring(0, at);
+String domain = email.substring(at + 1);
+
+String word = "Level";
+System.out.println(word.equalsIgnoreCase(new StringBuilder(word).reverse().toString()));
+
+System.out.printf("%-12s%.2f%n", "Book", 19.99);
+}
+}

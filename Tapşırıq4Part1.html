@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Box Model & Outline Workshop</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .section {
+            background: #fff;
+            border: 1px solid #ddd;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        .section-title {
+            font-weight: bold;
+            color: #005f33;
+            border-left: 4px solid #005f33;
+            padding-left: 8px;
+            margin-bottom: 15px;
+        }
+        /* Part 1: Outline Styles */
+        .outline-container {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .outline-box {
+            width: 90px;
+            height: 50px;
+            background: #e8f5e9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: bold;
+            color: #004d40;
+        }
+        .dotted { outline: 3px dotted #00897b; }
+        .dashed { outline: 3px dashed #00897b; }
+        .solid { outline: 3px solid #00897b; }
+        .double { outline: 3px double #00897b; }
+        .groove { outline: 3px groove #00897b; }
+        .ridge { outline: 3px ridge #00897b; }
+        .inset { outline: 3px inset #00897b; }
+        .outset { outline: 3px outset #00897b; }
+
+        /* Part 2: Box Model */
+        .box-model-demo {
+            background-color: #ffcc99;
+            padding: 20px;
+            width: 380px;
+            border: 5px solid #333;
+            margin-bottom: 10px;
+        }
+        .box-model-inner {
+            background-color: #b2dfdb;
+            padding: 25px;
+            border: 5px solid #558b2f;
+        }
+        .box-model-content {
+            background-color: #80cbc4;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        /* Part 3: Team Cards */
+        .cards-container {
+            display: flex;
+            gap: 20px;
+        }
+        .card {
+            width: 220px;
+            padding: 20px;
+            text-align: center;
+            background: #fff;
+        }
+        .card-1 { border: 2px solid #2e7d32; }
+        .card-2 { border: 2px dashed #1976d2; }
+        .card-3 { border: 2px dotted #fbc02d; }
+        
+        .avatar {
+            width: 60px;
+            height: 60px;
+            background: #212121;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px auto;
+            font-weight: bold;
+        }
+        .name { font-weight: bold; margin-bottom: 5px; }
+        .role { color: #666; font-size: 14px; margin-bottom: 15px; }
+        .btn {
+            padding: 6px 20px;
+            border: 1px solid #ad1457;
+            background: #fff;
+            color: #333;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>CSS Box Model & Outline Workshop</h2>
+
+    <!-- Part 1 -->
+    <div class="section">
+        <div class="section-title">Part 1 — Outline Styles</div>
+        <div class="outline-container">
+            <div class="outline-box dotted">dotted</div>
+            <div class="outline-box dashed">dashed</div>
+            <div class="outline-box solid">solid</div>
+            <div class="outline-box double">double</div>
+            <div class="outline-box groove">groove</div>
+            <div class="outline-box ridge">ridge</div>
+            <div class="outline-box inset">inset</div>
+            <div class="outline-box outset">outset</div>
+        </div>
+    </div>
+
+    <!-- Part 2 -->
+    <div class="section">
+        <div class="section-title">Part 2 — Box Model</div>
+        <div class="box-model-demo">
+            <div class="box-model-inner">
+                <div class="box-model-content">Content 300 × 80</div>
+            </div>
+        </div>
+        <p style="font-size: 14px;">Total width = 20 + 5 + 25 + 300 + 25 + 5 + 20 = <strong>400px</strong></p>
+    </div>
+
+    <!-- Part 3 -->
+    <div class="section">
+        <div class="section-title">Part 3 — Team Cards</div>
+        <div class="cards-container">
+            <div class="card card-1">
+                <div class="avatar">AL</div>
+                <div class="name">Aysel Aliyeva</div>
+                <div class="role">Frontend Developer</div>
+                <button class="btn">Follow</button>
+            </div>
+            <div class="card card-2">
+                <div class="avatar">RM</div>
+                <div class="name">Rashad Mammadov</div>
+                <div class="role">UI / UX Designer</div>
+                <button class="btn">Follow</button>
+            </div>
+            <div class="card card-3">
+                <div class="avatar">NH</div>
+                <div class="name">Nigar Hasanova</div>
+                <div class="role">Backend Developer</div>
+                <button class="btn">Follow</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

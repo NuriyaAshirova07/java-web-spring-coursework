@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Baku Coffee House</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f0eb;
+            margin: 0;
+            padding: 0;
+            color: #3b2219;
+        }
+        header {
+            background-color: #3b2219;
+            color: #fff;
+            text-align: center;
+            padding: 25px;
+        }
+        header h1 {
+            margin: 0;
+            font-family: Georgia, serif;
+            font-size: 32px;
+            letter-spacing: 1px;
+        }
+        header p {
+            margin: 5px 0 0 0;
+            font-style: italic;
+            font-size: 13px;
+            color: #d7ccc8;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        .section {
+            background: #fff;
+            border: 1px solid #e0d7ce;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        .section-title {
+            font-weight: bold;
+            color: #8d4004;
+            border-left: 4px solid #8d4004;
+            padding-left: 8px;
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+        /* Part 1 Fonts */
+        .fonts-grid {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .font-box {
+            background: #fdfbf7;
+            border: 1px solid #ebdccc;
+            padding: 15px;
+            width: 190px;
+        }
+        .font-box span {
+            font-size: 11px;
+            color: #777;
+            display: block;
+            margin-bottom: 8px;
+        }
+        /* Font variants */
+        .f-times { font-family: "Times New Roman", serif; }
+        .f-arial { font-family: Arial, sans-serif; }
+        .f-courier { font-family: "Courier New", monospace; }
+        .f-custom { font-family: sans-serif; font-weight: bold; }
+
+        .style-list div {
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        /* Part 2 Menu */
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px dotted #d7ccc8;
+        }
+        .menu-item:last-child { border-bottom: none; }
+        .price { color: #b71c1c; font-weight: bold; }
+
+        /* Part 3 Contact */
+        .contact-info div {
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+        .social-icons {
+            margin-top: 15px;
+            display: flex;
+            gap: 10px;
+        }
+        .social-btn {
+            width: 32px;
+            height: 32px;
+            background: #3b2219;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>☕ Baku Coffee House</h1>
+        <p>Fresh coffee every morning since 2010</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Part 1 -->
+        <div class="section">
+            <div class="section-title">Part 1 — Font Families</div>
+            <div class="fonts-grid">
+                <div class="font-box f-times">
+                    <span>"Times New Roman", serif</span>
+                    Fresh coffee every morning
+                </div>
+                <div class="font-box f-arial">
+                    <span>Arial, sans-serif</span>
+                    Fresh coffee every morning
+                </div>
+                <div class="font-box f-courier">
+                    <span>"Courier New", monospace</span>
+                    Fresh coffee every morning
+                </div>
+                <div class="font-box f-custom">
+                    <span>Audiowide (Google Font)</span>
+                    Fresh coffee every morning
+                </div>
+            </div>
+
+            <div class="section-title" style="margin-top: 25px;">Font Style, Weight & Variant</div>
+            <div class="style-list">
+                <div><em>font-style: normal</em> — Espresso</div>
+                <div><em>font-style: italic</em> — <span style="font-style: italic;">Espresso</span></div>
+                <div><em>font-weight: bold</em> — <span style="font-weight: bold;">Espresso</span></div>
+                <div><em>font-variant: small-caps</em> — <span style="font-variant: small-caps;">Espresso</span></div>
+            </div>
+        </div>
+
+        <!-- Part 2 -->
+        <div class="section">
+            <div class="section-title">Part 2 — Our Menu</div>
+            <div class="menu-item">
+                <span>☕ Cappuccino</span>
+                <span class="price">4.50 ₼</span>
+            </div>
+            <div class="menu-item">
+                <span>🍵 Azerbaijani Tea</span>
+                <span class="price">3.00 ₼</span>
+            </div>
+            <div class="menu-item">
+                <span>🍰 Cheesecake</span>
+                <span class="price">6.00 ₼</span>
+            </div>
+            <div class="menu-item">
+                <span>🍦 Ice Cream</span>
+                <span class="price">3.50 ₼</span>
+            </div>
+        </div>
+
+        <!-- Part 3 -->
+        <div class="section">
+            <div class="section-title">Part 3 — Contact Us</div>
+            <div class="contact-info">
+                <div>📍 28 Nizami Street, Baku</div>
+                <div>📞 +994 12 555 12 12</div>
+                <div>✉️ hello@bakucoffee.az</div>
+                <div>🕒 Every day 08:00 – 22:00</div>
+            </div>
+            <div class="social-icons">
+                <a href="#" class="social-btn">f</a>
+                <a href="#" class="social-btn">in</a>
+                <a href="#" class="social-btn">t</a>
+                <a href="#" class="social-btn">y</a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
