@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="az" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Spring Boot Demo</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<main>
+    <p class="eyebrow">SPRING BOOT DEMO</p>
+    <h1>Salam, <span th:text="${name}">Qonaq</span>!</h1>
+    <p class="muted">Server vaxtı: <span th:text="${time}">00:00</span></p>
+    <h2>Texnologiyalar</h2>
+    <ul><li th:each="item : ${items}" th:text="${item}">Spring Boot</li></ul>
+    <ol><li th:each="item : ${items}" th:text="${item}">Spring Boot</li></ol>
+    <nav><a th:href="@{/students}">Tələbələr</a> <a th:href="@{/swagger-ui.html}">Swagger UI</a></nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Add a book</title><link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div th:replace="~{fragments/layout :: header}"></div>
+<main>
+    <h1>Add a book</h1>
+    <form th:action="@{/books}" th:object="${book}" method="post">
+        <label>Title <input type="text" th:field="*{title}"></label>
+        <p class="error" th:if="${#fields.hasErrors('title')}" th:errors="*{title}"></p>
+        <label>Author <input type="text" th:field="*{author}"></label>
+        <p class="error" th:if="${#fields.hasErrors('author')}" th:errors="*{author}"></p>
+        <label>ISBN <input type="text" th:field="*{isbn}"></label>
+        <p class="error" th:if="${#fields.hasErrors('isbn')}" th:errors="*{isbn}"></p>
+        <label>Pages <input type="number" th:field="*{pages}"></label>
+        <p class="error" th:if="${#fields.hasErrors('pages')}" th:errors="*{pages}"></p>
+        <button type="submit">Save book</button>
+    </form>
+</main>
+<div th:replace="~{fragments/layout :: footer}"></div>
+</body>
+</html>

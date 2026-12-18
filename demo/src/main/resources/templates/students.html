@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="az" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tələbələr</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<main>
+    <p class="eyebrow">SPRING BOOT DEMO</p>
+    <h1>Tələbələr</h1>
+    <p th:if="${#lists.isEmpty(students)}" class="muted">Hələ tələbə əlavə edilməyib. Swagger UI vasitəsilə əlavə edə bilərsiniz.</p>
+    <table>
+        <thead><tr><th>ID</th><th>Ad</th><th>E-poçt</th></tr></thead>
+        <tbody><tr th:each="student : ${students}">
+            <td th:text="${student.id}"></td><td th:text="${student.name}"></td><td th:text="${student.email}"></td>
+        </tr></tbody>
+    </table>
+    <nav><a th:href="@{/home}">Ana səhifə</a> <a th:href="@{/swagger-ui.html}">Swagger UI</a></nav>
+</main>
+</body>
+</html>
