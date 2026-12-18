@@ -1,3 +1,4 @@
+// Outlook ilə müəllimə göndərilmə tarixi: 18.12.2026
 package az.khazar.library;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

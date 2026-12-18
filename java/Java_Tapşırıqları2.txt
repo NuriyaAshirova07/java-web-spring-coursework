@@ -1,3 +1,4 @@
+// Outlook ilə müəllimə göndərilmə tarixi: 25.10.2026
 //1
 public class Task1 {
 public static double toFahrenheit(double c) {

@@ -1,3 +1,4 @@
+@rem Outlook submission date: 18.12.2026
 @rem
 @rem Copyright 2015 the original author or authors.
 @rem

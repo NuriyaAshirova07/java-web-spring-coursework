@@ -1,3 +1,4 @@
+<!-- Outlook ilə müəllimə göndərilmə tarixi: 18.12.2026 -->
 # Library Manager — lab answers
 
 ## 2.3 — Why @Valid matters

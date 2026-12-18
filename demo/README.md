@@ -1,3 +1,4 @@
+<!-- Outlook ilə müəllimə göndərilmə tarixi: 18.12.2026 -->
 # Spring Boot Demo
 
 Java 21, Spring Boot 4.2.0 və Gradle 9.9.2 ilə hazırlanmış nümunə veb tətbiqi. Layihədə MVC və Thymeleaf səhifələri, REST API, Swagger UI, JPA və Actuator istifadə olunur.

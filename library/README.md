@@ -1,3 +1,4 @@
+<!-- Outlook ilə müəllimə göndərilmə tarixi: 18.12.2026 -->
 # Khazar Library
 
 Independent Spring Boot Library Manager lab. This project implements the validation, exception handling and Thymeleaf exercises from the two guides. It uses Java 21, Spring Boot 4.2.0, Gradle 9.9.2, H2 and JPA.
